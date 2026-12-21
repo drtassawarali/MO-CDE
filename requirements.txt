@@ -1,0 +1,8 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+pvlib==0.16.1
+numba==0.68.0
+torch==2.14.1
+pymoo==0.6.2
+matplotlib==3.11.2

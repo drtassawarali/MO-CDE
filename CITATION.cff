@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Why carbon-aware batch scheduling misses deadlines: later job arrivals, capacity reserves and their limits in solar-powered data centres"
+authors:
+  - family-names: Ali
+    given-names: Tassawar
+license: MIT
